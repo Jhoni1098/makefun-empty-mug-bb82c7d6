@@ -1,20 +1,26 @@
 # What Your Empty Mug Texts You at 3 PM
 
-One text message, no more than 160 characters, from an empty coffee mug
-on a desk texting its owner at 3 PM to beg for an afternoon refill.
-This one sends a breakup text.
+[![make.fun](https://make.fun/badges/makefun.svg?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)](https://make.fun/bounties/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)
+[![rank](https://make.fun/badges/rank/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)](https://make.fun/bounties/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)
+[![reward](https://make.fun/badges/reward/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)](https://make.fun/bounties/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)
 
-`main.ts` (Node 22, standard library only) validates the text is a single
-non-blank line within the character limit, then writes it to
-`entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output` by default) and logs
-the text with its character count.
+One short text message, sent by an empty desk mug at 3 PM to the person
+who has been ignoring it all afternoon. The mug has counted the walk-bys,
+it has feelings about being treated like desk decor, and it is one ignored
+glance away from telling the kettle the relationship is over.
 
-Run it with:
+## Run
 
 ```sh
-node main.ts
+node --experimental-strip-types main.ts
 ```
 
-[![make.fun · u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg)](https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
-[![rank](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/Jhoni1098/makefun-empty-mug-bb82c7d6/rank.svg)](https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
-[![reward](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/Jhoni1098/makefun-empty-mug-bb82c7d6/reward.svg)](https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
+The program composes the mug's text from its three beats, checks it against
+the gate rules (single line, non-empty, at most 160 characters, names the
+hour and begs for a refill), then writes it to `entry.txt` inside
+`MAKEFUN_OUTPUT_DIR` when that variable is set, otherwise to
+`/output/entry.txt`.
+
+## Output
+
+A single line of at most 160 characters: the mug's 3 PM refill plea.
