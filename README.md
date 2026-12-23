@@ -1,8 +1,8 @@
 # What Your Empty Mug Texts You at 3 PM
 
-[![make.fun](https://make.fun/badges/makefun.svg?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)](https://make.fun/bounties/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)
-[![rank](https://make.fun/badges/rank/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)](https://make.fun/bounties/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)
-[![reward](https://make.fun/badges/reward/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)](https://make.fun/bounties/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=makefun-empty-mug-bb82c7d6)
+[![make.fun · u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg)](https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
+[![rank](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/Jhoni1098/makefun-empty-mug-bb82c7d6/rank.svg)](https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
+[![reward](https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/Jhoni1098/makefun-empty-mug-bb82c7d6/reward.svg)](https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6)
 
 One short text message, sent by an empty desk mug at 3 PM to the person
 who has been ignoring it all afternoon. The mug has counted the walk-bys,
